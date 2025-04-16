@@ -1,1 +1,5 @@
-placeholder
+The acoustic DAQ is the heart of the BOREALIS. A SQ17 hydrophone from sensortech is located under a guard to protect the sensor element. The guard consists of 4 aluminum spacer, a 316 circular plate, and a resin printed cover to minimize flow noise. The guard may be removed if desired by user (See guard maintenance). 
+
+The hydrophone is connected to a pre-amplifier with 26.44 dB of gain. The output of the pre-amplflier is connected to a 24 bit delta sigma ADC which in low power mode has a 108 dB SNR. Acoustic samples are dithered ** insert line about dither and ENOB**.
+
+Data is stored on the DAQ sd card as s16le PCM .wav files and can also be transmitted in near real time to the linux sbc companion computer. See linux sbc portion of the repo. Note: historical data stored on the acoustic DAQ sd card cannot be retrieved by the linux sbc. Recovery of data off the acoustic DAQ is only possible by opening of the enclosure. Data stored on the raspberry pi may be exfiltrated out via the pi's wifi connection.
