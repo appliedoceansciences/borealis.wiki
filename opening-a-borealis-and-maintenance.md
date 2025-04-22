@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[Headers](#headers)  
+[Recovering Acoustic Data](https://github.com/appliedoceansciences/borealis/wiki/opening-a-borealis-and-maintenance#opening-for-gathering-saved-acoustic-data)
 [Emphasis](#emphasis)  
 
 
