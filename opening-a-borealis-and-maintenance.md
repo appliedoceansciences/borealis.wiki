@@ -1,6 +1,6 @@
 ##### Table of Contents  
-[Recovering Acoustic Data](#Opening for gathering saved acoustic data)
-[O-rings](#emphasis)  
+[Headers](#headers)  
+
 
 
 ## Opening for gathering saved acoustic data
