@@ -1,3 +1,9 @@
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+
+
+## Opening for gathering saved acoustic data
 To access raw acoustic data from a Borealis, first remove the locking cord from the end of the unit closest to the hydrophone.
 ![image](https://github.com/user-attachments/assets/b13c8b70-1d5f-45fe-ab45-e88cb835e79f)
 
