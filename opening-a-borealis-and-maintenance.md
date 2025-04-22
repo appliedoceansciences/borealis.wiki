@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[Recovering Acoustic Data](#https://github.com/appliedoceansciences/borealis/wiki/opening-a-borealis-and-maintenance#opening-for-gathering-saved-acoustic-data)
+[Recovering Acoustic Data](#Opening for gathering saved acoustic data)
 [O-rings](#emphasis)  
 
 
@@ -28,3 +28,5 @@ If the ribbon cable was disconnected, take care to ensure it is reconnected in t
 Slowly press the end cap down. If any resistance is met stop immediately and ensure the ribbon cable is not pinched.
 
 Once reattached, insert locking cord again. 
+
+## O-rings
