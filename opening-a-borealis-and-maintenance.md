@@ -1,6 +1,6 @@
 ##### Table of Contents  
-[Recovering Acoustic Data](https://github.com/appliedoceansciences/borealis/wiki/opening-a-borealis-and-maintenance#opening-for-gathering-saved-acoustic-data)
-[Emphasis](#emphasis)  
+[Recovering Acoustic Data](#https://github.com/appliedoceansciences/borealis/wiki/opening-a-borealis-and-maintenance#opening-for-gathering-saved-acoustic-data)
+[O-rings](#emphasis)  
 
 
 ## Opening for gathering saved acoustic data
