@@ -30,3 +30,14 @@ Slowly press the end cap down. If any resistance is met stop immediately and ens
 Once reattached, insert locking cord again. 
 
 ## O-rings
+
+There are 6 o-rings on a BOREALIS.
+
+4 Bore seals that seal the end caps to the main tube.
+1 Face seal that seals the vent to the bristlemouth end cap
+1 Face seal that seals the hydrophone to the top end cap
+The bore seals are Buna-N 70A 1/16 Fractional Width, Dash Number 030
+The face seals are Buna-N 70A 1/16 Fractional Width, Dash Number 013
+
+Each o-ring should receive a light coating of Molykote 111 or other suitable o-ring grease. 
+Each sealing surface should be inspected for debris (dust/hair) and scratches. 
