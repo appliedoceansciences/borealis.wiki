@@ -45,4 +45,8 @@ There are 6 o-rings on a BOREALIS:
 - The bore seals are Buna-N 70A 1/16 Fractional Width, Dash Number 030
 - The face seals are Buna-N 70A 1/16 Fractional Width, Dash Number 013
 
-Each o-ring should receive a light coating of Molykote 111 or other suitable o-ring grease, and each sealing surface should be inspected for debris (dust/hair) and scratches. 
+Each o-ring should receive a light coating of Molykote 111 or other suitable o-ring grease, and each sealing surface should be inspected for debris (dust/hair) and scratches.
+
+## Guard
+
+The hydrophone element is located under a guard to protect the sensor element. The guard consists of four aluminum spacers, a 316 stainless steel circular plate, and a resin printed cover to minimize flow noise. The guard may be removed if desired by user (TODO: write guard maintenance).
