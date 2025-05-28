@@ -1,4 +1,4 @@
-Borealis ships with a Raspberry Pi Zero 2W as an optional backseat coprocessor, which, which powered up, receives the raw acoustic data stream via a USB connection from the SCARI DAQ, for fanout to any number of soft-realtime DSP processes, and optional logging. The [cobs_to_shm](https://github.com/appliedoceansciences/cobs_to_shm) repository implements the Linux end of the interface between the DAQ microcontroller and soft-realtime logging and processing environment on the Linux SBC, as well as some simple examples of how to interact with the resulting sample data, both in realtime and in postprocessing.
+Borealis ships with a Raspberry Pi Zero 2W as an optional backseat coprocessor, which, when powered up, receives the raw acoustic data stream via a USB connection from the SCARI DAQ, for fanout to any number of soft-realtime DSP processes, and optional logging. The [cobs_to_shm](https://github.com/appliedoceansciences/cobs_to_shm) repository implements the Linux end of the interface between the DAQ microcontroller and soft-realtime logging and processing environment on the Linux SBC, as well as some simple examples of how to interact with the resulting sample data, both in realtime and in postprocessing.
 
 ### Details
 
@@ -12,6 +12,10 @@ Example soft-realtime reader code is available natively for C and Python, which 
 
 ## Instructions
 
+### Connecting to the Pi
+
+Upon powerup, the Linux SBC is configured to attempt to connect to a Wi-Fi network with the ssid `borealis`, password `borealis`. The default username and password is, likewise, `borealis`/`borealis`. 
+
 ### Flashing a new card
 
-Detailed instructions on how to reproduce the default Borealis Linux SBC environment can be found in the documentation for the [borealis_sbc](https://github.com/appliedoceansciences/borealis/wiki/Linux-SBC) repository 
+Detailed instructions on how to reproduce the default Borealis Linux SBC environment can be found in the documentation for the [borealis_sbc](https://github.com/appliedoceansciences/borealis/wiki/Linux-SBC) repository.
