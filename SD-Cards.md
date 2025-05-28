@@ -6,4 +6,4 @@ Format an SD card using the official tool from sdcard.org, which is careful to a
 
 ### Raspberry Pi
 
-The SD card comes preformatted with the latest headless 64-bit Raspberry Pi OS Lite image, and the necessary software to get acoustic data from the DAQ into any downstream soft-realtime DSP software. This software may be able to be used on other operating systems. For flashing a new card, please see the linux sbc set up pages.
+The SD card comes preformatted with the latest headless 64-bit Raspberry Pi OS Lite image, and the necessary software to get acoustic data from the DAQ into any downstream soft-realtime DSP software. This software may be able to be used on other operating systems. For flashing a new card, please see [Linux SBC](https://github.com/appliedoceansciences/borealis/wiki/Linux-SBC).
