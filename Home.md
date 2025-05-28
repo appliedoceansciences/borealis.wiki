@@ -1,3 +1,5 @@
+BOREALIS is the Bristlemouth Open Recorder & Edge-processor for Acoustic Low-power Information Systems (BOREALIS), a cutting-edge solution for passive acoustic monitoring and edge processing. Designed by Applied Ocean Sciences, BOREALIS delivers unmatched versatility, energy efficiency, and seamless Bristlemouth ecosystem integration.
+
 ### Functional description
 
 The acoustic DAQ is the heart of BOREALIS. A Sensor Tech SQ17 hydrophone is located under a guard to protect the sensor element. The guard consists of four aluminum spacers, a 316 stainless steel circular plate, and a resin printed cover to minimize flow noise. The guard may be removed if desired by user (See guard maintenance).
