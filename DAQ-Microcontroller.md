@@ -20,7 +20,7 @@ The DAQ microcontroller can be placed into bootloader mode in one of several way
 
 - Issuing a `flash` command via the UART attached to the Borealis Mote, by issuing `bm pub borealis flash 1 1` on the Bristlemouth bus
 
-- Opening the USB CDC device, setting its logical baud rate to 1200, and closing it again, such as with `stty hupcl speed 1200 < /dev/cu.usbmodem1101`
+- Opening the USB CDC device, setting its logical baud rate to 1200, and closing it again, such as with `stty hupcl speed 1200 < /dev/ttyACM0`
 
 On headless Linux, you may have to then manually mount the fake USB mass storage device exposed by the bootloader.
 
