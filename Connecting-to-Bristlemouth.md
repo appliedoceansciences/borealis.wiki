@@ -8,5 +8,23 @@ If using with the Sofar Smart Mooring system, the system should be placed with t
 
 ## Commands
 
+### Persistent configuration
+
+The following configuration variables are recognized by the Mote firmware:
+
+- `enable_daq_recording`: Boolean flag (0 or 1), defaults to 1. If enabled, the Mote requests that the DAQ start recording immediately after delivering a valid timestamp to the DAQ.
+
+- `enable_dsp`: Boolean flag, defaults to 1. If enabled, the Mote requests that the DAQ microcontroller perform basic DSP and emit any of several possible messages (i.e. PSPL).
+
+- `enable_pgram`: If this is enabled, then in addition to emitting PSPL messages, the DAQ microcontroller will emit finer-resolution PGRAM messages which are suitable for realtime scrolling spectrogram displays, or additional processing.
+
+- `enable_sbc`: Boolean flag, defaults to 0. If enabled, the Linux SBC will be powered up, and the DAQ's USB raw data output to it enabled, once the Mote has delivered a valid timestamp to the DAQ.
+
+- `sbc_command`: A string which will be executed as root on the Linux SBC upon boot, for the purpose of enabling various services desired by the end user. Defaults to `/usr/local/bin/borealis_default.sh`.
+
+- `sample_rate`: Defaults to 31250 samples per second. This value is communicated to the DAQ prior to starting recording or other uses of the ADC data stream. Other possible values of interest include standard sample rates such as 32000, 48000, or 96000 sps, in addition to lower sample rates. Power consumption and recording capacity will vary as expected with sample rate.
+
+These configuration variables can be set via `bm cfg` commands (TODO: document) at the Spotter USB CDC console, or via `cfg sys set` commands at the Mote USB CDC console. The exact syntax of these is described in the Bristlemouth documentation (TODO matt help linkify these).
+
 ## Output messages
 
