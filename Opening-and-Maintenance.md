@@ -21,7 +21,7 @@ The card will sit slightly out of the socket when ready to remove.
 
 ![image](https://github.com/user-attachments/assets/8f648146-af67-4ccb-9ba8-7f4e243b3c7b)
 
-For most purposes, this is all the access needed. Once the data is copied, the card can be erased, formatted and reinserted. See SD Card notes for more information.
+For most purposes, this is all the access needed. Once the data is copied, the card can be erased, formatted and reinserted. See [SD Card notes](https://github.com/appliedoceansciences/borealis/wiki/SD-Cards) for more information.
 
 ### Closing
 
