@@ -10,6 +10,8 @@ If, upon powerup, the firmware notices that the most recent directory still cont
 
 The set of numbered directories increments from `000000` to `999999` and, unless data has been deleted from the card, it will then fail to continue to log data, although the firmware will continue to perform other processing and passthrough tasks.
 
+Note that this copy of the data, stored on the acoustic DAQ microSD card, cannot be retrieved by the Linux SBC. Recovery of data recorded to the microSD card on the acoustic DAQ is only possible by opening of the enclosure. If logging of raw data is enabled on the Linux SBC, it and any derived results can be exfiltrated via the SBC's Wi-Fi connection.
+
 ### Flashing
 
 The DAQ microcontroller can be placed into bootloader mode in one of several ways:
