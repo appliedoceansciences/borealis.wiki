@@ -24,7 +24,7 @@ The DAQ microcontroller can be placed into bootloader mode in one of several way
 
 On headless Linux, you may have to then manually mount the fake USB mass storage device exposed by the bootloader.
 
-Once the bootloader is running, flash the compiled firmware by running the following command, assuming [uf2conf.py](https://github.com/microsoft/uf2/blob/master/utils/uf2conv.py) is at the given path: `~/Downloads/uf2/utils/uf2conv.py -b 0x4000 scari.bin`
+Once the bootloader is running, flash the compiled firmware by running the following command, assuming the [uf2conf.py](https://github.com/microsoft/uf2/) repository has been cloned at the given path: `~/Downloads/uf2/utils/uf2conv.py -b 0x4000 scari.bin`
 
 ### USB connectivity
 
