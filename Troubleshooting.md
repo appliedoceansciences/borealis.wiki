@@ -4,9 +4,9 @@ In the event of an issue: here is a list of things to try.
 
 First: check to see if the borealis's mote is connected to the bristlemouth bus.
 
-Issue a bm topo command at the spotter's command line
+Issue a ```bm topo``` command at the spotter's command line
 
-Then issue a bm info command to check to see if the mote has the borealis firmware running
+Then issue a ```bm info``` command to check to see if the mote has the borealis firmware running
 
 In the version string look for borealis.
 
