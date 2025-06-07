@@ -19,7 +19,9 @@ Next: lets move on to talking to the Data AcQuistion System (DAQ) in borealis.
 First lets check comms between the DAQ and the Mote
 At the spotter console issue a publish command with the following arguments
 <br/> 
-bm pub borealis hello 1 1
+<br/> 
+```bm pub borealis hello 1 1```
+<br/> 
 <br/> 
 ![image](https://github.com/user-attachments/assets/b54ef88f-a9e0-4c40-acd5-0059c58f3265)
 <br/> 
