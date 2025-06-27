@@ -22,7 +22,15 @@ These configuration variables can be set via `bm cfg` commands (TODO: document) 
 
 ### Output messages
 
-fill this out
+#### PSPL
+
+These messages encode the RMS sound pressure level (SPL) in decidecade bands. During each integration interval of length `dt` (nominally 0.98304 seconds), the mean-squared SPL is calculated for each decidecade band, with a weighting that accounts for alignment with the underlying FFT as in [1]. The set of reported decidecade bands will be those which fully fit within the flat portion of the passband, and have sufficient support within the underlying FFT, as noted in [1].
+
+The rms SPLs are each encoded with 12 bits, representing the half-open interval from -192 dB to 0 dB relative to ADC full scale, in 0.046875 dB increments. After extracting the given unsigned 12-bit integer and applying these offset and scaling values, the final conversion to absolute rms SPL levels in dB re uPa² requires adding the level in dB re uPa² of a full-scale signal at the ADC. This offset, or scaling factor if applied in SI units after converting from dB, will be a simple property of the hydrophone and the analog signal path (primarily preamp gain) between it and the ADC.
+
+Conversion of these values from mean-squared SPL in uPa², to SEL in uPa² seconds, may be performed downstream by multiplying the mean-squared SPL by `dt`. Note that these conversions must be applied in SI units prior to final conversion to dB.
+
+[1] ISO 7605:2023 section 1.1.4.3, Calculation of band levels in frequency domain using the DFT
 
 ### Other traffic
 
