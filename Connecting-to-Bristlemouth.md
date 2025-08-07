@@ -32,6 +32,21 @@ Conversion of these values from mean-squared SPL in uPa², to SEL in uPa² secon
 
 [1] ISO 7605:2023 section 1.1.4.3, Calculation of band levels in frequency domain using the DFT
 
+#### PGRAM
+
+These messages encode pixel values, or equivalently, power per band, in a format that can be rendered into a near-real-time scrolling spectrogram by downstream utilities, or plotted as line plots of band power versus time, from messages that are individually small enough to fit in an SBD packet.
+
+The set of frequency bins is logarithmically spaced, switching to linear spacing below a limit determined uniquely by the values of `df` and `bands_per_octave`. Specifically, the first of the log-spaced output bins would be the Nth linearly spaced frequency bin from DC, counting from zero, where `N = ceil(bands_per_octave / log(2))`. By convention, the lowest two linear frequency bins (the DC bin and the one adjacent to it) are omitted, as they are dominanted by whatever residual DC component is present, such that there are `N - 2` linearly-spaced bins in each message, and the first of the log-spaced bins is centered at a frequency of `N * df`. Python functions are available which map back and forth between frequency and bin index, given `df` and `bands_per_octave`.
+
+The value of `df` depends on the ADC sample rate and the FFT length. As currently implemented, the FFT length is not configurable, as most use cases would prefer a value at least as large as the available SRAM permits, and fixing it at compile time allows for a longer FFT length within the available SRAM.
+
+The log-frequency bins are populated with weighted averages over a sliding window of the original linear Hann-windowed FFT bins, with width and normalization calculated such that properties of interest are continuous across the lin-log boundary. The frequency of a high-SNR tone in either region can be correctly inferred to sub-bin precision, and renormalizing the spectrogram to show noise spectral density in power per Hz works as expected.
+
+The levels within each band are quantized to 0.75 dB increments and encoded with the half-open interval from 0 to 256 representing the half-open interval from -192 to 0 dB relative to full scale at the ADC. That is, a full-scale sine wave should result in a level of -3.01 dB, and be encoded with a bin value of 252. This range is sufficient to encode the quietest and loudest expected levels assuming the analog stage supports 22 effective bits, followed by a reasonable-length FFT.
+
+The independent parameter `dt`, assuming it is longer than `0.5 / df`, indicates how many FFT frames were incoherently averaged together to produce each output message. This value can be dialed from milliseconds to hours as desired.
+
+
 ### Other traffic
 
 The Borealis Mote is configured to receive GPS time from the attached Spotter buoy and pass it through to the DAQ microcontroller as standard NMEA messages, so that the DAQ microcontroller can timestamp the data in the logged `.wav` files and in the outgoing USB data stream.
