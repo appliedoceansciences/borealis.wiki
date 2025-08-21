@@ -8,11 +8,15 @@ Preferred method.
 
 Step 1: 
 Opening the pressure vessel
-First remove the locking cord from the end of the unit closest to the hydrophone.
+First remove the locking cord from the end of the unit closest to the hydrophone.  
+
+<img width="544" height="561" alt="Screenshot 2025-08-21 at 6 45 44 PM" src="https://github.com/user-attachments/assets/22c6a912-8800-4ef9-bc32-e7ec066c8ca4" />
+
 
 
 Step 2:
 Slow pull on the endcap, without twisting, to remove the hydrophone subassembly. Do not use a screwdriver to pry open the gap - use a plastic pry tool if necessary. The endcap assembly is connected to the rest of SCARI by a ribbon cable. Remove rainbow ribbon from top-assembly. 
+
 <img width="328" height="572" alt="Screenshot 2025-08-21 at 6 18 08 PM" src="https://github.com/user-attachments/assets/a34209c9-2b8a-4162-84fe-0e99926e3471" />
 
 
@@ -25,7 +29,7 @@ Insert a microusb cable into the DAQ unit and double click (twice within 1 secon
 Step 4:
 Clone UF2 tool to flash the unit.
 https://github.com/microsoft/uf2.git
-Within the repository, in the util folder there is a uf2conv.py script that can be used to flash the unit.
+Within the repository, in the utils folder there is a uf2conv.py script that can be used to flash the unit.
 
 The firmware is often distributed as a bzip2 compressed file. Please expand the bzip2 -d the file before flashing. The firmware should end with the file extension .bin when ready to flash.
 On a mac / graphical linux the microcontroller should mount as a usb drive automatically. On headless linux such as a rasp pi, you may need to mount the drive manually. 
@@ -38,15 +42,17 @@ If uf2conv doesn’t work, bossac can be used as a backup (installed via the bos
 
 See closing guide for instructions on how to close unit after firmware update.
 
-https://github.com/appliedoceansciences/borealis/wiki/Opening-and-Maintenance#closing
+https://github.com/appliedoceansciences/borealis/wiki/Opening-and-Maintenance#closing 
+  
 
-Secondary method
+
+Secondary method (if primary did not work)
 
 Log on to the raspberry pi. See https://github.com/appliedoceansciences/borealis/wiki/Linux-SBC#instructions
 
 Clone UF2 tool to flash the unit.
 https://github.com/microsoft/uf2.git
-Within the repository, in the util folder there is a uf2conv.py script that can be used to flash the unit.
+Within the repository, in the utils folder there is a uf2conv.py script that can be used to flash the unit.
 
 
 Connect to the spotter console via usb cable. Put the acoustic DAQ in bootloader mode by issuing `bm pub borealis flash 1 1` on the Bristlemouth bus. 
