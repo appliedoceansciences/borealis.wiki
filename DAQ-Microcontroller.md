@@ -12,23 +12,6 @@ The set of numbered directories increments from `000000` to `999999` and, unless
 
 Note that this copy of the data, stored on the acoustic DAQ microSD card, cannot be retrieved by the Linux SBC. Recovery of data recorded to the microSD card on the acoustic DAQ is only possible by opening of the enclosure. If logging of raw data is enabled on the Linux SBC, it and any derived results can be exfiltrated via the SBC's Wi-Fi connection.
 
-### Flashing
-
-The DAQ microcontroller can be placed into bootloader mode in one of several ways:
-
-- Pressing the physical reset button on the endcap PCB twice within an 0.5 second period
-
-- Issuing a `flash` command via the UART attached to the Borealis Mote, by issuing `bm pub borealis flash 1 1` on the Bristlemouth bus
-
-- Opening the USB CDC device, setting its logical baud rate to 1200, and closing it again, such as with `stty hupcl speed 1200 < /dev/ttyACM0`
-
-On headless Linux, you MAY have to then manually mount the fake USB mass storage device exposed by the bootloader. As root, this will look something like `mkdir -p /mnt/uf2 && mount /dev/sda /mnt/uf2`, assuming the device has enumerated as `/dev/sda`.
-
-If relevant, make sure you uncompress the binary using `bunzip2 scari.bin.bz2` to get a `scari.bin` file before proceeding to the next step.
-
-Once the bootloader is running, flash the compiled firmware by running the following command, assuming the [uf2conv.py](https://github.com/microsoft/uf2/) repository has been cloned at the given path: `~/Downloads/uf2/utils/uf2conv.py -b 0x4000 scari.bin`.
-
-If `uf2conv.py` is not available or the mass storage cannot be mounted, `bossac` can be used as a backup (installed via the `bossa-cli` package) with the following command, as root: `bossac -i -d --port=/dev/ttyACM0 -U -i --offset=0x4000 -w -v scari.bin -R`
 
 ### USB connectivity
 
