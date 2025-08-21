@@ -9,12 +9,10 @@ Step 1:
 Opening the pressure vessel
 First remove the locking cord from the end of the unit closest to the hydrophone.
 
-<img width="468" height="75" alt="image" src="https://github.com/user-attachments/assets/99a89c6b-a276-48fc-bb32-cc76d194d38d" />
 
 Step 2:
 Slow pull on the endcap, without twisting, to remove the hydrophone subassembly. Do not use a screwdriver to pry open the gap - use a plastic pry tool if necessary. The endcap assembly is connected to the rest of SCARI by a ribbon cable. Remove rainbow ribbon from top-assembly. 
 
-<img width="530" height="738" alt="image" src="https://github.com/user-attachments/assets/500b7aa6-63b5-48c6-8bc8-b8e884be2c40" />
 
 Step 3: 
 Insert a microusb cable into the DAQ unit and double click (twice within 1 second)  the button to put the unit into bootloader mode. The LED should change from flashing once every 4s to a slow fade in and out.
