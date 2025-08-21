@@ -4,7 +4,8 @@ Updating a BOREALIS requires updates to 3 subsystems: firmware on the acoustic D
 
 The DAQ microcontroller can be updated one of two ways.
 
-Preferred method.
+Preferred method.  
+
 Step 1: 
 Opening the pressure vessel
 First remove the locking cord from the end of the unit closest to the hydrophone.
@@ -12,6 +13,7 @@ First remove the locking cord from the end of the unit closest to the hydrophone
 
 Step 2:
 Slow pull on the endcap, without twisting, to remove the hydrophone subassembly. Do not use a screwdriver to pry open the gap - use a plastic pry tool if necessary. The endcap assembly is connected to the rest of SCARI by a ribbon cable. Remove rainbow ribbon from top-assembly. 
+<img width="328" height="572" alt="Screenshot 2025-08-21 at 6 18 08 PM" src="https://github.com/user-attachments/assets/a34209c9-2b8a-4162-84fe-0e99926e3471" />
 
 
 Step 3: 
