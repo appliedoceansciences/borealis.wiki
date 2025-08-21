@@ -2,13 +2,56 @@ Updating a BOREALIS requires updates to 3 subsystems: firmware on the acoustic D
 
 ### Flashing the firmware on the acoustic DAQ
 
-The DAQ microcontroller can be placed into bootloader mode in one of several ways:
+The DAQ microcontroller can be updated one of two ways.
 
-- Pressing the physical reset button on the endcap PCB twice within an 0.5 second period
+Preferred method.
+Step 1: 
+Opening the pressure vessel
+First remove the locking cord from the end of the unit closest to the hydrophone.
 
-- Issuing a `flash` command via the UART attached to the Borealis Mote, by issuing `bm pub borealis flash 1 1` on the Bristlemouth bus
+<img width="468" height="75" alt="image" src="https://github.com/user-attachments/assets/99a89c6b-a276-48fc-bb32-cc76d194d38d" />
 
-- Opening the USB CDC device, setting its logical baud rate to 1200, and closing it again, such as with `stty hupcl speed 1200 < /dev/ttyACM0`
+Step 2:
+Slow pull on the endcap, without twisting, to remove the hydrophone subassembly. Do not use a screwdriver to pry open the gap - use a plastic pry tool if necessary. The endcap assembly is connected to the rest of SCARI by a ribbon cable. Remove rainbow ribbon from top-assembly. 
+
+<img width="530" height="738" alt="image" src="https://github.com/user-attachments/assets/500b7aa6-63b5-48c6-8bc8-b8e884be2c40" />
+
+Step 3: 
+Insert a microusb cable into the DAQ unit and double click (twice within 1 second)  the button to put the unit into bootloader mode. The LED should change from flashing once every 4s to a slow fade in and out.
+
+<img width="265" height="369" alt="Screenshot 2025-08-21 at 6 18 50 PM" src="https://github.com/user-attachments/assets/c972915a-0216-463b-8bfa-8ee0527a3692" />
+
+
+Step 4:
+Clone UF2 tool to flash the unit.
+https://github.com/microsoft/uf2.git
+Within the repository, in the util folder there is a uf2conv.py script that can be used to flash the unit.
+
+The firmware is often distributed as a bzip2 compressed file. Please expand the bzip2 -d the file before flashing. The firmware should end with the file extension .bin when ready to flash.
+On a mac / graphical linux the microcontroller should mount as a usb drive automatically. On headless linux such as a rasp pi, you may need to mount the drive manually. 
+Call the script with the following arguments to flash the unit.
+python3 uf2conv.py -b 0x4000 scari_firmware_XXXX.bin
+
+If this does not work, check the LED to make sure it is still slow pulsing and in bootloader mode.
+
+If uf2conv doesn’t work, bossac can be used as a backup (installed via the bossa-cli package) with the following command: bossac -i -d --port=/dev/ttyPORTNAME -U -i --offset=0x4000 -w -v scari_firmware_XXXX.bin -R
+
+See closing guide for instructions on how to close unit after firmware update.
+
+https://github.com/appliedoceansciences/borealis/wiki/Opening-and-Maintenance#closing
+
+Secondary method
+
+Log on to the raspberry pi. See https://github.com/appliedoceansciences/borealis/wiki/Linux-SBC#instructions
+
+Clone UF2 tool to flash the unit.
+https://github.com/microsoft/uf2.git
+Within the repository, in the util folder there is a uf2conv.py script that can be used to flash the unit.
+
+
+Connect to the spotter console via usb cable. Put the acoustic DAQ in bootloader mode by issuing `bm pub borealis flash 1 1` on the Bristlemouth bus. 
+
+Confirm the DAQ is in bootloader mode by typing lsusb into the command line.
 
 On headless Linux, you MAY have to then manually mount the fake USB mass storage device exposed by the bootloader. As root, this will look something like `mkdir -p /mnt/uf2 && mount /dev/sda /mnt/uf2`, assuming the device has enumerated as `/dev/sda`.
 
