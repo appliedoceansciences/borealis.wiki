@@ -70,7 +70,12 @@ If `uf2conv.py` is not available or the mass storage cannot be mounted, `bossac`
 ### Flashing the firmware on the Mote
 
 Obtain the latest borealis firmware from the bm_protocol releases 
+
+Go to the following and link and scroll down to the assets area. Download the borealis-vXX.zip where XX is the newest release version compatible with your spotter system. See bristlemouth documentation for compatibility guide.
+
 https://github.com/bristlemouth/bm_protocol/releases
+
+<img width="1906" height="1222" alt="image" src="https://github.com/user-attachments/assets/26818ce1-6380-4913-b349-0044aad8bd4b" />
 
 Then see bristlemouth documentation for instructions on flashing the firmware.
 https://bristlemouth.notion.site/Guide-Bristlemouth-Mote-Firmware-Updates-aa1df989f2be4a4da9fd8a45e67c2f20 
